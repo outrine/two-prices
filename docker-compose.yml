@@ -1,0 +1,11 @@
+services:
+  prices:
+    build: .
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${HOST_PORT:-3080}:3080"
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true

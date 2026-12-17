@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Две цены · Россия и Казахстан</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body>
+<header><div class="wrap flex">
+<strong class="brand"><i data-i="logo"></i>Две цены</strong>
+<div class="grow"></div>
+<button id="lists"><i data-i="list"></i><span id="listName"></span><i data-i="down"></i></button>
+<div class="switch"><button id="rub">₽</button><button id="kzt">₸</button></div>
+<button class="icon" id="theme" title="Сменить тему"></button><button class="icon" id="settings" title="Настройки расчёта"><i data-i="settings"></i></button>
+</div></header>
+<main class="wrap">
+<div class="flex heading"><h2>Курсы валют</h2><small id="stamp"></small><button id="refresh" class="icon" title="Обновить курсы"><i data-i="refresh"></i></button>
+<div class="grow"></div><select id="cash" aria-label="Курсы обменника"><option value="">Обменник МиГ</option><option value="buy">МиГ покупает ₽</option><option value="sell">МиГ продаёт ₽</option></select></div>
+<div id="rates"></div><div id="warning" role="status"></div>
+<form id="entry" class="panel">
+<div id="pair"></div>
+<div class="flex foot"><button type="button" class="link" id="more"><i data-i="down"></i>Дополнительно</button>
+<div class="grow"></div><button type="button" id="bulk"><i data-i="paste"></i>Вставить списком</button>
+<button class="primary"><i data-i="plus"></i>Добавить к сравнению</button></div>
+</form>
+<section class="panel">
+<div class="flex toolbar"><h2>Сравнение <span id="count"></span></h2><div class="grow"></div>
+<label class="search"><i data-i="search"></i><input type="search" placeholder="Поиск товаров" id="search"></label>
+<button id="filters"><i data-i="filter"></i>Фильтры</button><button id="files" title="Импорт, экспорт и очистка"><i data-i="dots"></i></button></div>
+<div id="results"></div>
+</section>
+<section class="panel summary"><h2><i data-i="chart"></i>Итоги корзины</h2><div id="stats"></div></section>
+<footer>Данные хранятся в этом браузере</footer>
+</main>
+<dialog><form id="modal"></form></dialog><datalist id="categories"></datalist><div id="toast" role="alert" hidden></div>
+</body></html>

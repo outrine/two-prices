@@ -1,0 +1,6 @@
+compose.nuc.yaml
+start-nuc.sh
+.env
+.env.*
+node_modules/
+*.log
